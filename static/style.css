@@ -13,7 +13,12 @@ html {
 
 body {
     font-family: 'Inter', sans-serif;
-    background: #07111f;
+    background-color: #07111f;
+    background-image: linear-gradient(rgba(3, 10, 24, 0.76), rgba(3, 10, 24, 0.86)), url("https://img.magnific.com/free-vector/dynamic-light-trail-wallpaper-with-long-exposure-photography_1017-60184.jpg?semt=ais_hybrid&w=740&q=80");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
     color: #f1f5f9;
 }
 
