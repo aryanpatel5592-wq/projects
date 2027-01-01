@@ -99,4 +99,10 @@ def predict():
 
 
 if __name__ == "__main__":
+    print("\n" + "=" * 56)
+    print("       RAINFALL INTENSITY CLASSIFICATION")
+    print("=" * 56)
+    print("  Open your browser: http://127.0.0.1:5000")
+    print("  Health check:      http://127.0.0.1:5000/api/health")
+    print("=" * 56 + "\n")
     app.run(host="127.0.0.1", port=5000, debug=False)
