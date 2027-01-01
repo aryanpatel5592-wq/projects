@@ -1,7 +1,5 @@
 from pathlib import Path
 import pickle
-import webbrowser
-from threading import Timer
 
 import pandas as pd
 from flask import Flask, jsonify, render_template, request
@@ -107,6 +105,4 @@ if __name__ == "__main__":
     print("  Open your browser: http://127.0.0.1:5000")
     print("  Health check:      http://127.0.0.1:5000/api/health")
     print("=" * 56 + "\n")
-    url = "http://127.0.0.1:5000"
-    Timer(1.5, lambda: webbrowser.open_new(url)).start()
     app.run(host="127.0.0.1", port=5000, debug=False)
